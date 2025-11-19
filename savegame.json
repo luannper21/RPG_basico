@@ -1,0 +1,22 @@
+{
+    "personagem": {
+        "tipo": "Guerreiro",
+        "nome": "luann",
+        "hp": 105,
+        "hp_max": 120,
+        "ataque": 20,
+        "defesa": 8,
+        "nivel": 1,
+        "xp": 50,
+        "ouro": 13,
+        "mana": 30,
+        "mana_max": 30,
+        "chance_critico": 0.1,
+        "tipo_ataque": "F\u00edsico",
+        "vulnerabilidades": [],
+        "resistencias": [],
+        "velocidade": 10,
+        "inventario": []
+    },
+    "ouro_acumulado": 0
+}
